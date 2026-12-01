@@ -1,9 +1,3 @@
-
----
-
-### 2. File `README.vi.md` (Bản Tiếng Việt)
-
-```markdown
 # 🎵 Discord Song Requests
 
 [🇺🇸 Read in English](README.md)

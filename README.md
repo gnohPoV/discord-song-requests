@@ -1,26 +1,30 @@
 # 🎵 Discord Song Requests
 
-Một bot Discord siêu nhẹ, cho phép điều khiển Spotify từ xa thông qua extension **Spicetify**. 
+[🇻🇳 Đọc bằng Tiếng Việt](README.vi.md)
 
-## ✨ Tính năng
-- **Prefix Commands:** `?play`, `?skip`, `?np`, `?queue`.
-- **Quyền Admin ảo:** Cấp quyền điều khiển cho bất kỳ User ID nào (không cần tạo Role trên server).
-- **Hiển thị Now Playing:** Hiển thị thông tin bài hát, thanh tiến trình, và ảnh bìa Album.
-- **Không cần FFmpeg/Voice:** Bot chỉ điều khiển Spotify, không stream audio vào voice channel.
+An another version of "Twitch Song Requests" on Spicetify Extension, but for Discord!
 
-## 🚀 Cách hoạt động
-1. Bot Python (`bot.py`) chạy một WebSocket Server.
-2. Extension Spicetify (`discord-requests.js`) trên Spotify của bạn kết nối tới bot.
-3. Bạn gõ `?play <bài hát>` trên Discord -> Bot gửi lệnh qua WebSocket -> Spotify phát nhạc.
+A lightweight Discord bot that allows you to control Spotify remotely via the **Spicetify** extension. Built with Python, it runs seamlessly on Windows, Linux, and macOS without the need for FFmpeg or voice dependencies.
 
-## 📦 Cài đặt
+## ✨ Features
+- **Prefix Commands:** Simple commands like `?play`, `?skip`, `?np`, `?queue`.
+- **Virtual Admin:** Grant control permissions to specific User IDs without creating Discord roles.
+- **Now Playing UI:** Beautiful embed with track info, progress bar, and album art.
+- **Zero Audio Bloat:** The bot only controls Spotify, no audio streaming into voice channels.
 
-### Yêu cầu
-- Đã cài **Spotify** và **Spicetify**.
-- Có **Bot Token** từ [Discord Developer Portal](https://discord.com/developers/applications).
-- **Python 3.10+** (Script cài đặt sẽ tự động cài nếu chưa có).
+## 🚀 How It Works
+1. The Python bot (`bot.py`) runs a WebSocket server in the background.
+2. The Spicetify extension (`discord-requests.js`) running on your Spotify client connects to this WebSocket.
+3. You type `?play <song>` in Discord -> The bot sends the command via WebSocket -> Spotify plays the song.
 
-### Cài đặt tự động
+## 📦 Installation
+
+### Prerequisites
+- **Spotify** and **Spicetify** installed.
+- A **Discord Bot Token** from the [Developer Portal](https://discord.com/developers/applications).
+- **Python 3.10+** (The installation script will install it automatically if missing).
+
+### Auto-Install
 
 **Linux / macOS:**
 ```bash
